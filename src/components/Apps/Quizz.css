@@ -1,0 +1,56 @@
+.quiz-app {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.question-container {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.question-text {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.option-label {
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.radio-input {
+    cursor: pointer;
+}
+
+.answer-display {
+    background-color: #e8f5e8;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #4caf50;
+}
+
+.correct {
+    color: #4caf50;
+    font-weight: bold;
+}
+
+.incorrect {
+    color: #f44336;
+    font-weight: bold;
+}
